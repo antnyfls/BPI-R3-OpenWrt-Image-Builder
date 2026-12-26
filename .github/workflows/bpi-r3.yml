@@ -1,6 +1,8 @@
 name: Build Banana BPI R3 Firmware
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
     build:
         name: Build
