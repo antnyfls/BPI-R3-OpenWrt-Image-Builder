@@ -74,7 +74,7 @@ jobs:
             ppp-mod-pppol2tp ppp-mod-pptp pptpd qosify relayd sqm-scripts
             tc-tiny wireguard-tools xl2tpd xtables-nft
 
-            # Contenedores y Virtualización (Docker y LXC)
+            # Containers and Virtualization (Docker and LXC)
             cgroup-tools containerd docker docker-compose dockerd
             lxc lxc-auto lxc-templates runc tini
 
